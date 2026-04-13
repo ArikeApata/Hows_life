@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — Lumière</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <style>
+    .page-hero { background: linear-gradient(160deg, #2b1f1a 0%, #c98b7a 50%, #f2ddd5 100%); }
+
+    .press-strip {
+      background: var(--blush);
+      padding: 4rem 0;
+      text-align: center;
+    }
+    .press-strip h3 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--light-text);
+      margin-bottom: 2rem;
+    }
+    .press-logos {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+    }
+    .press-logos span {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--mid);
+      letter-spacing: 0.05em;
+      opacity: 0.65;
+    }
+
+    .contact-strip {
+      background: var(--dark);
+      padding: 5rem 0;
+      text-align: center;
+      color: #fff;
+    }
+    .contact-strip h2 {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 300;
+      margin-bottom: 0.8rem;
+    }
+    .contact-strip p {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav scrolled" id="navbar">
+    <div class="nav__logo"><a href="../index.html">Lumière</a></div>
+    <button class="nav__toggle" id="navToggle"><span></span><span></span><span></span></button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="lifestyle.html">Lifestyle</a></li>
+      <li><a href="growing-up.html">Growing Up</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-hero">
+    <p class="page-hero__label">The Writer</p>
+    <h1 class="page-hero__title">About <em>Lumière</em></h1>
+    <p class="page-hero__desc">A space where real life meets beautiful writing.</p>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img zoom-on-hover fade-up">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&auto=format&fit=crop" alt="The Writer" loading="lazy"/>
+        </div>
+        <div class="about-content fade-up" style="--delay:0.15s">
+          <div class="section-label">Hello, I'm</div>
+          <h2>A storyteller who believes ordinary life deserves extraordinary words.</h2>
+          <p>Lumière began as a personal journal and grew into a space where I could document everything I was experiencing — the stumbling and the flourishing, the brunches and the breakthroughs, the cities and the concerts.</p>
+          <p>I write about lifestyle because the small choices we make every day are anything but small. I write about growing up because nobody warns you how much of it never really stops. And I cover events because culture is how a generation speaks — and I want to be one of the ones listening closely and writing it all down.</p>
+          <p>This blog is my portfolio, my journal, and my love letter to living fully. Welcome.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>60+</h3>
+              <p>Essays Published</p>
+            </div>
+            <div class="stat">
+              <h3>3</h3>
+              <p>Categories</p>
+            </div>
+            <div class="stat">
+              <h3>4yr</h3>
+              <p>Writing Since</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESS -->
+  <section class="press-strip fade-up">
+    <div class="container">
+      <h3>As Seen In</h3>
+      <div class="press-logos">
+        <span>Zikoko</span>
+        <span>Pulse NG</span>
+        <span>Guardian Life</span>
+        <span>BellaNaija</span>
+        <span>The Native</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-strip fade-up">
+    <div class="container">
+      <h2>Let's Work Together</h2>
+      <p>Open for brand collaborations, event coverage, and editorial commissions.</p>
+      <a href="mailto:hello@lumiere.blog" class="btn btn--outline" style="border-color:var(--rose); color:var(--blush);">Get in Touch →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Lumière</span>
+        <p>A writer's world — one story at a time.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="lifestyle.html">Lifestyle</a>
+        <a href="growing-up.html">Growing Up</a>
+        <a href="events.html">Events</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#">IG</a><a href="#">TW</a><a href="#">PT</a>
+      </div>
+    </div>
+    <div class="footer__bottom"><p>© 2026 Lumière. Crafted with intention.</p></div>
+  </footer>
+
+  <script src="../js/posts.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

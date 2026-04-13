@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lumière — A Writer's World</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <a href="index.html">Lumière</a>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="pages/lifestyle.html">Lifestyle</a></li>
+      <li><a href="pages/growing-up.html">Growing Up</a></li>
+      <li><a href="pages/events.html">Events</a></li>
+      <li><a href="pages/about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content fade-up">
+      <p class="hero__eyebrow">Stories Worth Telling</p>
+      <h1 class="hero__title">A Life Observed,<br/><em>A World Written</em></h1>
+      <p class="hero__sub">Lifestyle · Growing Up · Events</p>
+      <a href="pages/lifestyle.html" class="btn btn--outline">Explore the Blog</a>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- FEATURED ARTICLE -->
+  <section class="featured section-pad">
+    <div class="container">
+      <div class="section-label">Featured</div>
+      <div class="featured__grid">
+        <article class="featured__card card--large fade-up">
+          <div class="card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&auto=format&fit=crop" alt="Lifestyle feature" loading="lazy"/>
+            <span class="card__tag">Lifestyle</span>
+          </div>
+          <div class="card__body">
+            <time class="card__date">April 10, 2026</time>
+            <h2 class="card__title">The Art of Slow Mornings: Reclaiming Your Time Before the World Wakes</h2>
+            <p class="card__excerpt">There's a certain magic in the hour before everything begins. Before notifications, before obligations — just you, a warm mug, and the quiet possibility of the day.</p>
+            <a href="pages/lifestyle.html" class="card__link">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <div class="featured__side">
+          <article class="card card--side fade-up" style="--delay:0.1s">
+            <div class="card__img-wrap card__img-wrap--sm">
+              <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&auto=format&fit=crop" alt="Growing Up" loading="lazy"/>
+              <span class="card__tag card__tag--blush">Growing Up</span>
+            </div>
+            <div class="card__body">
+              <time class="card__date">April 5, 2026</time>
+              <h3 class="card__title">Twenty-Three Lessons I Learned the Hard Way</h3>
+              <a href="pages/growing-up.html" class="card__link">Read More <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="card card--side fade-up" style="--delay:0.2s">
+            <div class="card__img-wrap card__img-wrap--sm">
+              <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&auto=format&fit=crop" alt="Events" loading="lazy"/>
+              <span class="card__tag card__tag--sage">Events</span>
+            </div>
+            <div class="card__body">
+              <time class="card__date">March 28, 2026</time>
+              <h3 class="card__title">Lagos Fashion Week 2026: The Designers Rewriting the Rules</h3>
+              <a href="pages/events.html" class="card__link">Read More <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY STRIP -->
+  <section class="categories section-pad--sm">
+    <div class="container">
+      <div class="categories__grid">
+        <a href="pages/lifestyle.html" class="cat-card cat-card--lifestyle fade-up">
+          <div class="cat-card__icon">✦</div>
+          <h3>Lifestyle</h3>
+          <p>Mornings, habits, beauty, home</p>
+        </a>
+        <a href="pages/growing-up.html" class="cat-card cat-card--growing fade-up" style="--delay:0.1s">
+          <div class="cat-card__icon">◎</div>
+          <h3>Growing Up</h3>
+          <p>Letters to self, milestones, lessons</p>
+        </a>
+        <a href="pages/events.html" class="cat-card cat-card--events fade-up" style="--delay:0.2s">
+          <div class="cat-card__icon">✿</div>
+          <h3>Events</h3>
+          <p>Fashion, culture, city recaps</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST POSTS GRID -->
+  <section class="latest section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Latest Posts</div>
+        <a href="pages/lifestyle.html" class="see-all">See All →</a>
+      </div>
+      <div class="posts-grid" id="postsGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE BANNER -->
+  <section class="quote-banner">
+    <div class="container">
+      <blockquote class="quote fade-up">
+        <p>"Writing is the painting of the voice — every word, a brushstroke."</p>
+        <cite>— Voltaire</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter section-pad">
+    <div class="container">
+      <div class="newsletter__wrap fade-up">
+        <div class="newsletter__text">
+          <p class="section-label">Stay in the loop</p>
+          <h2>Letters from Lumière</h2>
+          <p>New essays, event coverage, and quiet thoughts — straight to your inbox. No clutter, just words.</p>
+        </div>
+        <form class="newsletter__form" id="newsletterForm">
+          <input type="email" placeholder="your@email.com" required />
+          <button type="submit" class="btn btn--filled">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Lumière</span>
+        <p>A writer's world — one story at a time.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="pages/lifestyle.html">Lifestyle</a>
+        <a href="pages/growing-up.html">Growing Up</a>
+        <a href="pages/events.html">Events</a>
+        <a href="pages/about.html">About</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter">TW</a>
+        <a href="#" aria-label="Pinterest">PT</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Lumière. Crafted with intention.</p>
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
